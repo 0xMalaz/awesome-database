@@ -60,6 +60,7 @@
 - [Roshi](https://github.com/soundcloud/roshi/) - Roshi is a large-scale CRDT set implementation for timestamped events.
 - [Lmdbjni](https://github.com/deephacks/lmdbjni) - LMDB for Java, which is a very fast embedded key/value store with full ACID semantics.
 - [HollowDB](https://github.com/firstbatchxyz/hollowdb) - HollowDB is a decentralized & privacy-preserving key-value database on the Arweave network, powered by Warp Contracts.
+- [DurableStore](https://github.com/nazeeh111/DurableStore) - Embedded Rust key-value store with atomic batches, a checksummed write-ahead log and recovery that can be inspected before repair.
 
 ## Graph
 
